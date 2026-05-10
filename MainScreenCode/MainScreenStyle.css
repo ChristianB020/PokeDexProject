@@ -1,0 +1,199 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Prompt", sans-serif;
+    color: black;
+    background: #2C2C2C;   
+
+}
+
+
+form{
+    border: 50px solid #EE4B2B;
+ 
+    background-color: white;
+}
+
+
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; /* Centers content vertically */
+    text-align: center; /* Centers text horizontally */
+    min-height: 400px; /* You can adjust the height as needed */
+    padding: 100px 20vw; /* Adds padding around the section */
+    position: relative; /* Keeps the relative positioning */
+}
+
+
+    #HeaderContainer {
+        display: flex; /* Enables Flexbox to align items horizontally */
+        flex-direction:row;
+        align-items: center; /* Vertically centers the items within the container */
+        width: 100%;
+        
+
+    }
+
+    .mainHeader{
+        font-size: 2rem;
+        color: white;
+        font-family: "Prompt", sans-serif;
+        font-weight: bold;
+       
+    }
+
+    .searchContainer{
+        display: flex; /* Enables Flexbox to align items horizontally */
+        align-items: center; /* Vertically centers the items within the container */
+        justify-content: flex-start; /* Aligns items to the left, change if needed */
+        gap: 1px; /* Adds spacing between the items (adjust the value as needed) */
+        padding: 10px; /* Optional padding for spacing */
+
+    }
+
+    #spriteImg{
+        width: 500px;
+        height: 500px;
+    }
+
+    #messageNotFound{
+        display: none;
+    }
+
+    .container {
+        padding: 20px;
+        
+    }
+    
+    .list-wrapper {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr); /* Set to 2 columns */
+        gap: 30px;
+    }
+    
+    .list-item {
+        display: flex;
+        justify-content: center;
+    }
+    
+.classContainer{
+   display: flex;
+   justify-content: center;
+
+}
+
+#MainCardContainer{
+    display: none;
+}
+
+    .card {
+        text-align: center;
+        border: 2px solid black;
+        height: 350px; 
+        width: 250px; 
+        padding: 30px; 
+        margin-top: 20px;
+        margin-bottom: 10px;
+        border-radius: 12px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        background-color: #fff;
+        text-align: center;
+        transition: transform 0.3s ease;
+        box-sizing: border-box; 
+    }
+    
+    
+    .card:hover {
+        transform: translateY(-10px);
+    }
+    
+    .img-wrap {
+        margin-bottom: 15px;
+        padding: 10px;
+    }
+    
+    .img-wrap img {
+        width: 150px;
+        height: 150px;
+        border-radius: 8px;
+    }
+    
+    .name-wrap {
+        padding: 10px 0;
+    }
+ 
+    .body3-font {
+        font-size: 14px;
+        color: #888;
+        margin: 0;
+    }
+
+    #search-wrapper{
+        display: flex;
+        justify-content: center; /* Center horizontally */
+        align-items: center; /* Center vertically */
+      
+    }
+    #pokemonNameSearch{
+        width: 100%;
+        border-radius: 10px;
+        
+    }
+    
+    .pokeDisplayName {
+        font-size: 20px;
+        font-weight: bold;
+        color: #333;
+        margin: 5px 0 0 0;
+    }
+    
+    .mainHeader{
+        font-family:'Courier New', Courier, monospace;
+        font-weight: bold;
+        font-size: 4rem;
+    }
+
+    #HeaderContainer{
+        width:100%;
+        height: 150px;
+        background-color: #EE4B2B;
+       
+    }
+
+    #searchInnerContainer{
+    display: flex;
+    justify-content: center;
+    font-family:"Prompt", sans-serif; 
+    color: white;
+    width: 500px;
+    display: flex; /* Align input and button in a row */
+    border-radius: 10px; /* Rounded corners */
+    overflow: hidden; /* Clip the inner elements */
+    background-color:#EE4B2B; /* Background color of the container */
+    padding: 20px;
+
+    }
+
+    button{
+        border-radius: 5px;
+        font-family: "Prompt", sans-serif;
+        font-weight: bold;
+        margin: 10px;
+        color: black;
+        background-color: white
+        
+    }
+
+    #pokeball{
+        height: 100px;
+        width: 100px;
+        margin: 15px;
+    }
+

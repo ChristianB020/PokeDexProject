@@ -1,0 +1,42 @@
+body {
+    font-family: "Prompt", sans-serif;
+    color: rgb(255, 255, 255);
+    background: #2C2C2C;   
+    display: flex;
+    flex-direction: row;
+    gap: 20px; /* Optional: adds some space between sections */
+    padding: 20px;
+    max-width: 1200px; /* Optional: prevents sections from stretching too wide */
+    margin: 0 auto; /* Centers the content */
+}
+
+#section1, #section2 {
+    flex: 1; /* Ensures both sections take equal width */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#section1 .header-wrapper {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#pokemonImg {
+    max-width: 100%;
+    height: auto;
+}
+
+#section2 {
+    align-items: flex-start; /* Aligns content to the left in section2 */
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+    body {
+        flex-direction: column;
+    }
+}

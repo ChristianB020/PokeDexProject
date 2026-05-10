@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile First Design</title>
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            font-size: 16px; /* Base font size */
+        }
+
+        /* Mobile First Container */
+        .container {
+            width: 100%;
+            padding: 0 15px;
+            margin: 0 auto;
+        }
+
+        /* Mobile First Header */
+        .header {
+            background: #333;
+            padding: 1rem 0;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            color: white;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        /* Mobile Navigation */
+        .nav-toggle {
+            display: block; /* Shown by default on mobile */
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        .nav {
+            width: 100%; /* Full width on mobile */
+            display: none; /* Hidden by default */
+            margin-top: 1rem;
+        }
+
+        .nav.active {
+            display: block;
+        }
+
+        .nav-list {
+            list-style: none;
+        }
+
+        .nav-item {
+            margin: 1rem 0;
+        }
+
+        .nav-link {
+            color: white;
+            text-decoration: none;
+            font-size: 1.1rem;
+        }
+
+        /* Mobile First Cards */
+        .card-grid {
+            display: grid;
+            grid-template-columns: 1fr; /* Single column on mobile */
+            gap: 1rem;
+            padding: 1rem 0;
+        }
+
+        .card {
+            background: #f4f4f4;
+            padding: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Mobile First Hero Section */
+        .hero {
+            padding: 2rem 0;
+            text-align: center;
+            background: #f8f9fa;
+        }
+
+        .hero-title {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero-text {
+            margin-bottom: 1.5rem;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 0.8rem 1.5rem;
+            background: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            width: 100%; /* Full width on mobile */
+            text-align: center;
+        }
+
+        /* Footer */
+        .footer {
+            background: #333;
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+        }
+
+        /* Tablet Styles (min-width: 768px) */
+        @media (min-width: 768px) {
+            .container {
+                padding: 0 2rem;
+                max-width: 720px;
+            }
+
+            .nav-toggle {
+                display: none; /* Hide hamburger menu */
+            }
+
+            .nav {
+                display: block; /* Always show nav */
+                width: auto; /* Auto width */
+                margin-top: 0;
+            }
+
+            .nav-list {
+                display: flex;
+                gap: 2rem;
+            }
+
+            .nav-item {
+                margin: 0;
+            }
+
+            .card-grid {
+                grid-template-columns: repeat(2, 1fr); /* Two columns */
+            }
+
+            .button {
+                width: auto; /* Auto width */
+            }
+        }
+
+        /* Desktop Styles (min-width: 1024px) */
+        @media (min-width: 1024px) {
+            .container {
+                max-width: 960px;
+            }
+
+            .card-grid {
+                grid-template-columns: repeat(3, 1fr); /* Three columns */
+            }
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+        }
+
+        /* Large Desktop Styles (min-width: 1200px) */
+        @media (min-width: 1200px) {
+            .container {
+                max-width: 1140px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">Logo</div>
+                <button class="nav-toggle" onclick="toggleNav()">☰</button>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="#" class="nav-link">Home</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">About</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">Services</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero-title">Welcome to Mobile First</h1>
+            <p class="hero-text">This is an example of a mobile-first website design that scales up for larger screens.</p>
+            <a href="#" class="button">Learn More</a>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="card-grid">
+            <div class="card">
+                <h2>Card 1</h2>
+                <p>Content that stacks on mobile and forms columns on larger screens.</p>
+            </div>
+            <div class="card">
+                <h2>Card 2</h2>
+                <p>Content that stacks on mobile and forms columns on larger screens.</p>
+            </div>
+            <div class="card">
+                <h2>Card 3</h2>
+                <p>Content that stacks on mobile and forms columns on larger screens.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Mobile First Website. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleNav() {
+            document.querySelector('.nav').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

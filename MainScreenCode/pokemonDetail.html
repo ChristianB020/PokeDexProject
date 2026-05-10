@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemon detail</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section id="section1">
+    <div class="header-wrapper">
+            <a href="./pokemonMainScreen.html">
+                <img src="/assets/back-to-home.svg" alt="black to home" class="back-bth" id="back-bth">
+            </a>
+         <h2 id="name"></h2>
+    </div>
+
+
+ <div id="imageContainer">
+    <img id="pokemonImg" alt="pokeImg">
+ </div>
+        
+    </section>
+
+
+
+    <section id="section2">
+        <p id="pokeAbout">About</p>
+
+
+        <img src="/assets/weight.svg" alt="weight">
+        <p id="weightStat" class="">Weight</p>
+
+
+        <img src="/assets/height.svg" alt="height">
+        <p id="heightStat" class="caption-font">Height</p>
+
+
+        <div class="pokemon-detail">
+            <p id="pokeMove" class="caption-font">Move</p>
+        </div>
+
+        <p class="pokemon-description"></p>
+
+
+        <p>Base Stats</p>
+
+        <div class="stat-wrap" data-stat="HP">
+            <p id="hp" class="stat">HP:</p>
+            <progress class="statProgress value="" max="230"> </progress>
+        </div>
+
+
+        <div class="stat-wrap" data-stat="ATK">
+            <p id="atk" class="stat">ATK:</p>
+            <progress class="statProgress" value="" max="230"> </progress>
+        </div>
+
+
+        <div class="stat-wrap" data-stat="DEF">
+            <p id="def" class="stat">DEF:</p>
+            <progress class="statProgress value="" max="230"> </progress>
+        </div>
+
+
+        <div class="stat-wrap" data-stat="SATK">
+            <p id="satk" class="stat">SATK:</p>
+            <progress class="statProgress value="" max="230"> </progress>
+        </div>
+
+
+        <div class="stat-wrap" data-stat="SATK">
+            <p id="sdef" class="stat">SDEF:</p>
+            <progress class="statProgress value="" max="230"> </progress>
+        </div>
+
+
+
+        <div class="stat-wrap" data-stat="SATK">
+            <p id="speed" class="stat">SPEED:</p>
+            <progress class="statProgress value="" max="230"> </progress>
+        </div>
+    
+    </section>
+  
+
+    <script src="pokemonDetail.js"></script>
+</body>
+
+</html>

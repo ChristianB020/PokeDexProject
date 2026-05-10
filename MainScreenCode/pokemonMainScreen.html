@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PokeDex</title>
+    <link rel="stylesheet" href="MainScreenStyle.css">
+</head>
+
+<body>
+
+    <header>
+    <div id="HeaderContainer">
+        <img id="pokeball" src="/assets/pokeball.svg" style="background-color: #EE4B2B;" alt="pokeball">
+        <h1 class="mainHeader">PokeDex</h1>
+
+
+        <div id="search-wrapper">
+            <div id="searchInnerContainer">
+                <!-- <img src="/assets/search.svg" alt="search symbol"> -->
+                <label style="margin: 10px;" for="pokemonNameSearch">Search</label>
+                <input type="text" id="pokemonNameSearch" placeholder="Enter pokemon name or Id">
+            </div>
+            <button onclick="fetchPokemonData()"> Fetch Pokemon </button>
+        </div>
+    </div>
+    </header>
+
+
+<form action="">
+    <div id="MainCardContainer" class="classContainer">
+        <div id="mainCard" class="card">
+            <div class="img-wrap">
+                <img id="mainCardImg"
+                    src="https://raw.githubusercontent.com/jnovack/pokemon-svg/refs/heads/master/svg/6.svg"
+                    alt=`${pokemon.name}`>
+            </div>
+            <div class="name-wrap">
+                <p id="mainCardID" class="body3-font">#6</p>
+                <p id="mainCardName" class="pokeDisplayName">Charizard</p>
+            </div>
+        </div>
+    </div>
+
+
+    <section id="pokeGrid" class="pokemon-list">
+        <div class="container">
+            <div class="list-wrapper">
+                <div class="list-item">
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="number-wrap">
+        <p class="pokemonCaption">#${pokemonID}</p>
+    </div>
+
+</form>
+
+
+    <script src="MainScreenLogic.js"></script>
+
+</body>
+
+</html>
